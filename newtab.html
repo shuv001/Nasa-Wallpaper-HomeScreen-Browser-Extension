@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>NASA Wallpaper Tab</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="top-right-controls">
+    <div class="search-controls">
+      <input type="text" id="wallpaperSearchInput" placeholder="Wallpaper search (e.g., galaxies)" list="searchSuggestions">
+      <datalist id="searchSuggestions">
+        <option value="Moon">
+        <option value="Sun">
+        <option value="Nebula">
+        <option value="Pillars of Creation">
+        <option value="Galaxies">
+        <option value="Stars">
+        <option value="Black Hole">
+        <option value="Astronaut">
+      </datalist>
+      <button id="wallpaperSearchBtn">Search & Next Wallpaper</button>
+    </div>
+    <button id="nextWallpaperBtn">Next Random Wallpaper</button>
+  </div>
+
+  <div id="main-content">
+    <img src="google.png" alt="Google" id="google-logo">
+    <div class="search-bar-container">
+      <input type="search" id="googleSearchBar" placeholder="Search Google or type a URL">
+    </div>
+
+    <div id="shortcuts-container">
+      </div>
+    <div class="shortcut-buttons">
+      <button id="addShortcutBtn">Add Shortcut</button>
+      <button id="clearShortcutsBtn">Clear All Shortcuts</button>
+    </div>
+  </div>
+
+  <div id="shortcutModal" class="modal">
+    <div class="modal-content">
+      <span class="close-button"><img src="close.png" alt="close" id="close-logo"></span>
+      <h2 id="modalTitle">Add New Shortcut</h2>
+      <label for="shortcutName">Name:</label>
+      <input type="text" id="shortcutName" placeholder="e.g., Gmail">
+      <label for="shortcutUrl">URL:</label>
+      <input type="text" id="shortcutUrl" placeholder="e.g., https://mail.google.com">
+      <input type="hidden" id="shortcutIndex"> <button id="saveShortcutBtn">Save Shortcut</button>
+    </div>
+  </div>
+
+  <script src="newtab.js"></script>
+</body>
+</html>

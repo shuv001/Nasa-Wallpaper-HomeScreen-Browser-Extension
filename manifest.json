@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "NASA Wallpaper Tab",
+  "version": "1.0",
+  "description": "Displays latest NASA images as your new tab background, with a Google-like search and dynamic shortcuts.",
+  "permissions": ["storage"],
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "host_permissions": [
+    "https://images-api.nasa.gov/*",
+    "https://api.nasa.gov/*",
+    "https://s2.googleusercontent.com/*",
+    "https://www.google.com/*"
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "64": "icon64.png",
+    "128": "icon128.png"
+  }
+}
